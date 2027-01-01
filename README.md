@@ -127,7 +127,7 @@ python3 examples/quickstart.py             # end-to-end demo
 python3 experiments/run_experiment.py      # rewrites RESULTS.md (~1 s)
 ```
 
-Requires Python 3.12 and NumPy only.
+Requires Python 3.10+ and NumPy only (developed and tested on Python 3.12).
 
 ## Complex extension (2026-12-28 cross-check)
 
