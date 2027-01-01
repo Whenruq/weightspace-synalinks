@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weightspace"
+version = "0.1.0"
+description = "A neural network as a JSON variable an agent can rewrite: strict config validation, budgeted edit sandbox, feature/label adapter, dict-level KerasNetwork bridge. Pure NumPy."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["weightspace"]
